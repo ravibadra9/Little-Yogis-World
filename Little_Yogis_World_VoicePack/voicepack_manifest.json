@@ -1,0 +1,362 @@
+[
+  {
+    "category": "01_Intros",
+    "file": "INTRO_01_Main_Energy.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\01_Intros\\INTRO_01_Main_Energy.mp3",
+    "start_s": 0.055,
+    "end_s": 17.236,
+    "duration_s": 17.181,
+    "text": "Hello little yogis! Welcome to Little Yogis World! Roll out your mat, take a big breath, and smile bright. Are you ready to stretch and shine? 3, 2, 1, Let's go!"
+  },
+  {
+    "category": "01_Intros",
+    "file": "INTRO_02_Partner_Duo.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\01_Intros\\INTRO_02_Partner_Duo.mp3",
+    "start_s": 17.756,
+    "end_s": 33.038,
+    "duration_s": 15.282,
+    "text": "Hey friends! Welcome back to Little Yogis World! Grab a buddy, a sibling, or your favorite grown-up—it's partner yoga time! Ready? 3, 2, 1, Here we go!"
+  },
+  {
+    "category": "01_Intros",
+    "file": "INTRO_03_Calm_Bedtime.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\01_Intros\\INTRO_03_Calm_Bedtime.mp3",
+    "start_s": 33.411,
+    "end_s": 51.605,
+    "duration_s": 18.194,
+    "text": "Hi little yogis. Welcome to Little Yogis World. Let's take a soft, slow breath together, relax our bodies, and feel calm and cozy. Ready? 3, 2, 1, Let's begin."
+  },
+  {
+    "category": "01_Intros",
+    "file": "INTRO_04_Short_Universal.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\01_Intros\\INTRO_04_Short_Universal.mp3",
+    "start_s": 52.076,
+    "end_s": 63.749,
+    "duration_s": 11.673,
+    "text": "Hello little yogis! Welcome to Little Yogis World! Time for fun yoga magic! 3, 2, 1, Let's go!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_01_Next_Pose.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_01_Next_Pose.mp3",
+    "start_s": 64.412,
+    "end_s": 67.394,
+    "duration_s": 2.982,
+    "text": "Awesome! Let's try our next pose!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_02_Fun_Pose_Hold.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_02_Fun_Pose_Hold.mp3",
+    "start_s": 67.982,
+    "end_s": 72.881,
+    "duration_s": 4.9,
+    "text": "Ooh, look at this fun pose! Can you hold it nice and steady?"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_03_Deep_Breath.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_03_Deep_Breath.mp3",
+    "start_s": 73.483,
+    "end_s": 78.437,
+    "duration_s": 4.955,
+    "text": "Take a deep breath in... and breathe out slow!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_04_Nice_Balance.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_04_Nice_Balance.mp3",
+    "start_s": 78.937,
+    "end_s": 83.283,
+    "duration_s": 4.346,
+    "text": "Nice balance! Keep smiling, you're doing great!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_05_Stretch_Tall.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_05_Stretch_Tall.mp3",
+    "start_s": 83.75,
+    "end_s": 87.99,
+    "duration_s": 4.241,
+    "text": "Stretch up tall! Feel that happy magic energy!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_06_Super_Strong.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_06_Super_Strong.mp3",
+    "start_s": 88.562,
+    "end_s": 92.814,
+    "duration_s": 4.251,
+    "text": "Super strong! Hold it just a little longer!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_07_Way_To_Go.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_07_Way_To_Go.mp3",
+    "start_s": 93.406,
+    "end_s": 97.654,
+    "duration_s": 4.248,
+    "text": "Way to go, little yogi! Stay steady and calm!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_08_Superstar.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_08_Superstar.mp3",
+    "start_s": 98.213,
+    "end_s": 101.994,
+    "duration_s": 3.781,
+    "text": "You're a yoga superstar! Keep breathing!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_09_Switch_Sides.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_09_Switch_Sides.mp3",
+    "start_s": 102.717,
+    "end_s": 106.524,
+    "duration_s": 3.807,
+    "text": "Awesome job! Now let's switch to the other side!"
+  },
+  {
+    "category": "02_Cues",
+    "file": "CUE_10_Round_Two.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\02_Cues\\CUE_10_Round_Two.mp3",
+    "start_s": 107.21,
+    "end_s": 110.45,
+    "duration_s": 3.24,
+    "text": "Round two! You've totally got this!"
+  },
+  {
+    "category": "03_Transitions",
+    "file": "TRANS_01_Almost_Done_Great_Job.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\03_Transitions\\TRANS_01_Almost_Done_Great_Job.mp3",
+    "start_s": 110.961,
+    "end_s": 117.807,
+    "duration_s": 6.846,
+    "text": "Almost done... 3, 2, 1, great job!"
+  },
+  {
+    "category": "03_Transitions",
+    "file": "TRANS_02_321_Next_Pose.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\03_Transitions\\TRANS_02_321_Next_Pose.mp3",
+    "start_s": 118.533,
+    "end_s": 124.175,
+    "duration_s": 5.643,
+    "text": "3, 2, 1, time for the next pose!"
+  },
+  {
+    "category": "03_Transitions",
+    "file": "TRANS_03_Hold_It_321_Nice.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\03_Transitions\\TRANS_03_Hold_It_321_Nice.mp3",
+    "start_s": 124.954,
+    "end_s": 131.953,
+    "duration_s": 7.0,
+    "text": "Hold it... 3, 2, 1, nice!"
+  },
+  {
+    "category": "03_Transitions",
+    "file": "TRANS_04_321_Here_We_Go.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\03_Transitions\\TRANS_04_321_Here_We_Go.mp3",
+    "start_s": 132.725,
+    "end_s": 137.894,
+    "duration_s": 5.169,
+    "text": "3, 2, 1, here we go!"
+  },
+  {
+    "category": "04_Outros",
+    "file": "OUTRO_01_Energetic.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\04_Outros\\OUTRO_01_Energetic.mp3",
+    "start_s": 138.595,
+    "end_s": 152.788,
+    "duration_s": 14.192,
+    "text": "Woohoo! You did amazing today, little yogis! Thank you for playing and stretching in Little Yogis World! Don't forget to smile, drink some water, and subscribe for more yoga fun! Bye-bye!"
+  },
+  {
+    "category": "04_Outros",
+    "file": "OUTRO_02_Calm.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\04_Outros\\OUTRO_02_Calm.mp3",
+    "start_s": 153.437,
+    "end_s": 164.227,
+    "duration_s": 10.79,
+    "text": "Wonderful job today, little yogis. You are strong, calm, and brave. Sweet dreams and see you next time in Little Yogis World. Bye!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_01_Namaste.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_01_Namaste.mp3",
+    "start_s": 167.589,
+    "end_s": 169.333,
+    "duration_s": 1.744,
+    "text": "Namaste pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_02_Butterfly.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_02_Butterfly.mp3",
+    "start_s": 169.809,
+    "end_s": 171.32,
+    "duration_s": 1.511,
+    "text": "Butterfly pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_03_Tree.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_03_Tree.mp3",
+    "start_s": 171.721,
+    "end_s": 172.967,
+    "duration_s": 1.246,
+    "text": "Tree pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_04_Dancer.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_04_Dancer.mp3",
+    "start_s": 173.345,
+    "end_s": 174.662,
+    "duration_s": 1.317,
+    "text": "Dancer pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_05_Warrior.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_05_Warrior.mp3",
+    "start_s": 175.021,
+    "end_s": 176.469,
+    "duration_s": 1.448,
+    "text": "Warrior pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_06_Airplane.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_06_Airplane.mp3",
+    "start_s": 176.845,
+    "end_s": 178.262,
+    "duration_s": 1.417,
+    "text": "Airplane pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_07_Star.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_07_Star.mp3",
+    "start_s": 178.63,
+    "end_s": 180.015,
+    "duration_s": 1.385,
+    "text": "Star pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_08_Boat.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_08_Boat.mp3",
+    "start_s": 180.4,
+    "end_s": 181.567,
+    "duration_s": 1.166,
+    "text": "Boat pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_09_Cobra.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_09_Cobra.mp3",
+    "start_s": 181.887,
+    "end_s": 183.263,
+    "duration_s": 1.376,
+    "text": "Cobra pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_10_Downward_Dog.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_10_Downward_Dog.mp3",
+    "start_s": 183.638,
+    "end_s": 185.01,
+    "duration_s": 1.372,
+    "text": "Downward dog!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_11_Cat_And_Cow.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_11_Cat_And_Cow.mp3",
+    "start_s": 185.425,
+    "end_s": 186.824,
+    "duration_s": 1.399,
+    "text": "Cat and cow!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_12_Childs_Pose.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_12_Childs_Pose.mp3",
+    "start_s": 187.214,
+    "end_s": 188.607,
+    "duration_s": 1.393,
+    "text": "Child's pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_13_Frog.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_13_Frog.mp3",
+    "start_s": 189.006,
+    "end_s": 190.381,
+    "duration_s": 1.375,
+    "text": "Frog pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_14_Bridge.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_14_Bridge.mp3",
+    "start_s": 190.783,
+    "end_s": 192.101,
+    "duration_s": 1.319,
+    "text": "Bridge pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_15_Wheel.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_15_Wheel.mp3",
+    "start_s": 192.472,
+    "end_s": 193.789,
+    "duration_s": 1.317,
+    "text": "Wheel pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_16_Shoulder_Stand.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_16_Shoulder_Stand.mp3",
+    "start_s": 194.192,
+    "end_s": 195.525,
+    "duration_s": 1.333,
+    "text": "Shoulder stand!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_17_Crow.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_17_Crow.mp3",
+    "start_s": 195.937,
+    "end_s": 197.219,
+    "duration_s": 1.283,
+    "text": "Crow pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_18_Triangle.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_18_Triangle.mp3",
+    "start_s": 197.61,
+    "end_s": 199.197,
+    "duration_s": 1.587,
+    "text": "Triangle pose!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_19_Crescent_Lunge.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_19_Crescent_Lunge.mp3",
+    "start_s": 199.608,
+    "end_s": 201.082,
+    "duration_s": 1.474,
+    "text": "Crescent lunge!"
+  },
+  {
+    "category": "05_Pose_Callouts",
+    "file": "POSE_20_Partner_Heart.mp3",
+    "path": "C:\\Users\\admin\\Documents\\Yoga Kids\\Little_Yogis_World_VoicePack\\05_Pose_Callouts\\POSE_20_Partner_Heart.mp3",
+    "start_s": 201.494,
+    "end_s": 203.259,
+    "duration_s": 1.766,
+    "text": "Partner heart pose!"
+  }
+]

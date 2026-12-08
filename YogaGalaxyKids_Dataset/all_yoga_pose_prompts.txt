@@ -1,0 +1,293 @@
+================================================================================
+KIDS YOGA MASTER POSE PROMPTS LIBRARY (ALL POSE TYPES)
+Based on @yogagalaxykids (806 Unique Master Poses Study)
+================================================================================
+
+HOW TO USE (GLOBAL STYLE HEADER - Prepend to any pose prompt below):
+Solo Header:
+"Reference the uploaded character sheet. Full-body 3D Pixar-style render of the exact same character (same face, hair, outfit, colors, barefoot). Centered with full limbs visible, solid pure white background (#FFFFFF), soft studio lighting, no text, no stars, no props, no yoga mat."
+
+Partner/Duo Header:
+"Reference the uploaded character sheets for Character A (taller/left) and Character B (shorter/right). Full-body 3D Pixar-style render of both exact characters in matching yoga outfits, barefoot. Cleanly centered, solid pure white background (#FFFFFF), soft studio lighting, no text, no props, no yoga mat."
+
+================================================================================
+1. SEATED, CALM & BEDTIME POSES (10 Poses)
+================================================================================
+
+[01] Easy Seated Namaste (Sukhasana)
+Front view, sitting cross-legged upright, palms pressed together in prayer at chest, relaxed shoulders, warm friendly smile.
+
+[02] Lotus Meditation (Padmasana)
+Front view, sitting cross-legged with ankles resting on thighs, hands resting palms-up on knees in chin mudra, eyes gently closed or calm smile.
+
+[03] Butterfly Pose (Baddha Konasana)
+Front view, seated upright with soles of feet pressed together, knees dropped outward, both hands holding feet, peaceful smile.
+
+[04] Seated Side Bend
+Front view, seated cross-legged, one palm flat on floor beside hip, opposite arm sweeping overhead in a curved side stretch, joyful smile.
+
+[05] Seated Spinal Twist
+Three-quarter front view, seated cross-legged, torso twisted gently to one side, one hand on opposite knee, other hand behind hip, looking over shoulder.
+
+[06] Seated Forward Fold (Paschimottanasana)
+Side profile, seated with legs stretched straight forward together, torso folded over thighs, hands reaching to hold toes, relaxed neck.
+
+[07] Head-to-Knee Side Stretch (Janu Sirsasana)
+Front-three-quarter view, seated with one leg extended straight out to side and other foot tucked into inner thigh, torso leaning sideways reaching both hands toward extended foot.
+
+[08] Wide-Legged Straddle Stretch (Upavistha Konasana)
+Front view, seated with both legs spread wide in a V-shape, torso leaning forward with arms extended straight ahead on floor, happy smile.
+
+[09] Hero Pose (Vajrasana)
+Three-quarter side view, kneeling upright sitting back on heels, knees together, hands resting neatly on thighs, calm confident posture.
+
+[10] Seated Compass / Heron Stretch
+Three-quarter view, seated on floor with one leg bent flat and other leg lifted straight up high, both hands holding raised ankle/foot, bright smile.
+
+================================================================================
+2. STANDING & BALANCE POSES (14 Poses)
+================================================================================
+
+[11] Mountain Pose Arms Up (Urdhva Hastasana)
+Front view, standing tall with feet together, both arms stretched straight overhead, palms facing inward, cheerful confident expression.
+
+[12] Tree Pose (Vrikshasana)
+Front view, balancing on one straight leg, opposite foot pressed against inner thigh, knee turned out, hands pressed in prayer at chest or overhead.
+
+[13] Dancer Pose (Natarajasana)
+Three-quarter side view, balancing on one leg, torso leaning slightly forward, one arm reaching straight ahead, opposite hand holding raised back ankle upward.
+
+[14] Eagle Pose (Garudasana)
+Front view, balancing on slightly bent standing leg with opposite leg wrapped around it, arms crossed and twisted in front of face, focused smile.
+
+[15] Warrior I (Virabhadrasana I)
+Side-three-quarter view, front knee bent 90 degrees, back leg straight with heel down, hips facing forward, both arms raised straight overhead.
+
+[16] Warrior II (Virabhadrasana II)
+Front-facing torso with side-turned legs, wide lunge stance, front knee bent, back leg straight, arms stretched horizontally to sides, gazing over front hand.
+
+[17] Warrior III / Airplane Balance
+Side profile, balancing on one straight leg, torso and lifted back leg forming a horizontal T-line, arms stretched out wide like airplane wings (or forward).
+
+[18] Standing Side Crescent Stretch
+Front view, standing tall with feet together, arms raised overhead with hands clasped, torso curving smoothly to one side in a crescent moon shape.
+
+[19] Triangle Pose (Trikonasana)
+Front view, wide straight-legged stance, torso tilted sideways, lower hand reaching shin/ankle, upper arm pointing straight up toward sky, looking up.
+
+[20] Extended Side Angle
+Front view, wide lunge with front knee bent, front forearm or hand resting near front foot, top arm reaching diagonally overhead in one long line.
+
+[21] Star Pose
+Front view, wide straight-legged stance, both arms stretched diagonally upward in a big V-shape, wide joyful open smile.
+
+[22] Standing Forward Fold (Uttanasana)
+Side profile, standing with straight legs, torso folded completely downward from hips, hands touching floor beside feet, head relaxed.
+
+[23] Standing Split / One-Leg Balance
+Side profile, balancing on one foot with hands planted on floor, opposite leg kicked straight up vertically toward sky, head looking toward camera.
+
+[24] Half Moon Balance (Ardha Chandrasana)
+Front-side view, balancing on one leg and same-side fingertips touching floor, opposite leg lifted parallel to floor, top arm pointing straight up.
+
+================================================================================
+3. FLEXIBILITY, SPLITS & LUNGE POSES (7 Poses)
+================================================================================
+
+[25] Low Crescent Lunge (Anjaneyasana)
+Side profile, front knee bent 90 degrees, back knee and shin resting gently on floor behind, torso upright, both arms reaching straight up overhead.
+
+[26] King Arthur / Quad Stretch Lunge
+Side profile, low lunge with back knee down, lifting back foot upward and reaching back hand overhead/behind to hold foot, proud smiling face.
+
+[27] Runner's Lunge
+Side profile, deep lunge with front knee bent over ankle, back leg extended straight behind with toes tucked, fingertips resting lightly on floor beside front foot.
+
+[28] Lizard Pose
+Three-quarter side view, deep lunge with front foot outside hands, both forearms resting on floor, back leg extended straight behind.
+
+[29] Full Front Split (Hanumanasana)
+Side profile, sitting upright with front leg stretched straight ahead and back leg stretched straight behind flat on floor, arms resting on hips or raised overhead.
+
+[30] Gate Pose (Parighasana)
+Front view, kneeling on one knee with opposite leg extended straight to the side, torso bending sideways toward extended leg, top arm arcing overhead.
+
+[31] Pyramid Pose (Parsvottanasana)
+Side profile, staggered straight-leg stance with front foot forward and back foot angled slightly, torso folded flat over front leg, hands near shin.
+
+================================================================================
+4. CORE, STRENGTH & ARM BALANCES (8 Poses)
+================================================================================
+
+[32] Boat Pose (Navasana)
+Three-quarter side view, balancing on sit-bones, straight legs lifted together at 45 degrees forming a V-shape, arms extended forward parallel to floor.
+
+[33] High Plank Pose
+Side profile, straight body line from head to heels, arms straight directly under shoulders, core engaged, neutral smiling gaze toward floor.
+
+[34] Side Plank (Vasisthasana)
+Front-side view, balancing on one straight arm and stacked outer foot, body lifted in a straight diagonal line, top arm pointing straight up.
+
+[35] Side Plank Star / Split
+Front-side view, balancing on one hand and bottom foot, top leg lifted high and top hand grabbing raised big toe (or reaching up), smiling brightly.
+
+[36] Crow Balance Pose (Bakasana)
+Three-quarter side view, balancing on both palms planted shoulder-width, knees tucked onto back of upper arms, feet lifted off floor, playful smile.
+
+[37] Goddess Squat
+Front view, wide stance with toes turned out, knees bent deeply in squat, palms pressed in prayer at chest (or goalpost arms), cheerful smile.
+
+[38] Garland Squat (Malasana)
+Front view, deep yogic squat with feet flat, knees wide, elbows pressing gently inside knees, hands in prayer at heart, bright smile.
+
+[39] Dolphin Pose
+Side profile, inverted V-shape balancing on both forearms and toes, hips lifted high, head off floor, legs straight.
+
+================================================================================
+5. BACKBENDS, FLOOR & INVERSIONS (12 Poses)
+================================================================================
+
+[40] Cat-Cow Stretch
+Side profile, kneeling on hands and knees in tabletop, gentle downward belly dip with chest lifted and head looking forward happily (or arched upward cat back).
+
+[41] Child's Pose (Balasana)
+Side profile, kneeling with hips resting back on heels, torso folded softly forward over thighs, forehead resting down, arms stretched forward.
+
+[42] Cobra Pose (Bhujangasana)
+Three-quarter side view, lying belly-down with legs straight behind, chest lifted gently on straight or softly bent arms, warm smile.
+
+[43] Sphinx Pose
+Three-quarter side view, lying on belly propped calmly on forearms, elbows under shoulders, chest open, relaxed smile.
+
+[44] Bow Pose (Dhanurasana)
+Side profile, lying on stomach, knees bent with hands reaching back to hold ankles, chest and thighs lifted off floor in a bow arch.
+
+[45] Camel Pose (Ustrasana)
+Side profile, kneeling upright on shins, chest arched open backward, hands reaching back onto heels, gentle upward gaze.
+
+[46] Bridge Pose (Setu Bandhasana)
+Side profile, lying on back with knees bent and feet flat, hips lifted high toward ceiling, arms flat beneath body with fingers interlaced.
+
+[47] Wheel / Full Bridge (Urdhva Dhanurasana)
+Side profile, body arched upward in a rainbow curve balancing on hands and feet, head hanging naturally smiling toward viewer.
+
+[48] Shoulder Stand / Candle (Sarvangasana)
+Side profile, resting on upper back and shoulders, hands supporting lower back, both legs stretched straight vertically toward sky.
+
+[49] Plow Pose (Halasana)
+Side profile, resting on upper back and shoulders, legs stretched overhead with toes touching floor behind head, arms flat behind back.
+
+[50] Chin-Stand / Scorpion Inversion
+Side profile, balancing on chest/chin and forearms, legs arched forward overhead toward crown of head, cute smiling face looking at viewer.
+
+[51] Happy Baby Pose
+Side profile, lying flat on back, knees bent wide toward armpits, hands holding outer edges of feet, joyful playful smile.
+
+================================================================================
+6. ANIMAL YOGA POSES (Kids Theme Favorites - 8 Poses)
+================================================================================
+
+[52] Downward-Facing Dog (Puppy Pose)
+Side profile, hands and feet planted forming a crisp inverted V-shape, hips high, heels pressing down, smiling face looking toward knees.
+
+[53] Frog Squat Pose
+Front view, wide deep squat on tiptoes with hands touching floor between knees, knees bent out wide, playful wide grin.
+
+[54] Flamingo Balance
+Front view, standing tall on one leg, other foot tucked behind knee, arms bent like wings at sides, cheerful smile.
+
+[55] Lion Breath Pose
+Front view, kneeling upright sitting on heels, hands spread wide like paws on knees, wide bright eyes and playful open-mouth smile.
+
+[56] Turtle / Tortoise Pose
+Three-quarter front view, seated with knees bent wide, arms threaded under calves reaching toward feet, torso rounded gently forward.
+
+[57] Crab / Reverse Tabletop
+Side profile, hands and feet planted facing upward, hips lifted horizontally like a tabletop, looking slightly forward with smile.
+
+[58] Butterfly Flap Pose
+Front view, seated holding soles of feet together, fluttering knees playfully upward/downward, big joyful smile.
+
+[59] Swan / Pigeon Pose (Kapotasana)
+Side profile, front shin bent across mat, back leg stretched straight behind, torso lifted tall with chest proud and hands on hips or floor.
+
+================================================================================
+7. PARTNER / DUO YOGA POSES (Highest-View Viral Format - 14 Poses)
+================================================================================
+
+[60] Partner Side-by-Side Namaste
+Front view, both characters sitting cross-legged close together side-by-side, palms in prayer at chest, smiling warmly at viewer.
+
+[61] Partner Seated Forward-Fold Hand Hold
+Side profile, both seated facing each other with soles of feet pressed together, holding hands and leaning in balanced harmony.
+
+[62] Partner Double Boat Pose
+Side profile, both seated facing each other, holding hands and pressing soles of feet together high in the air forming a symmetric double-V boat.
+
+[63] Partner Standing Heart Arch
+Front view, standing side-by-side holding inner hands down and reaching outer arms up overhead touching fingertips to form a big heart shape.
+
+[64] Partner Tree Hand-in-Hand
+Front view, standing side-by-side in Tree Pose (outer knees bent out), inner hands joined together, outer hands raised or on hip, smiling.
+
+[65] Partner Mirror Warrior II
+Front view, standing side-by-side facing opposite directions in wide Warrior II lunge, front hands touching or palm-to-palm in center.
+
+[66] Partner Foot-to-Foot Airplane (Acro Balance)
+Side profile, both standing facing each other holding hands, leaning back while lifting one leg forward to press soles of feet together, forming an A-frame.
+
+[67] Partner Double Downward Dog (Stacked)
+Side profile, taller character in Downward Dog, smaller character in front or placing hands/feet carefully on lower back/mat in synced pyramid shape.
+
+[68] Partner Back-to-Back Chair Squat
+Three-quarter front view, standing back-to-back pressing spines together, knees bent in a 90-degree chair squat, arms folded or on hips, smiling.
+
+[69] Partner Back-to-Back Seated Twist
+Front-three-quarter view, sitting cross-legged back-to-back, both twisting right to place one hand on partner's knee, smiling joyfully.
+
+[70] Partner Shoulder Ride Balance
+Front view, taller character standing strong in wide squat/lunge holding smaller character's ankles while smaller character sits upright on shoulders with arms out.
+
+[71] Partner Table Ride Pose
+Side profile, taller character in strong Tabletop on hands and knees, smaller character kneeling/balancing gently upright on partner's flat back, smiling.
+
+[72] Partner Wheel + Spotter
+Side profile, one character arched up in Wheel Bridge Pose while partner stands beside gently supporting waist/back, smiling encouragingly.
+
+[73] Partner L-Shape / Carry Balance
+Front-side view, taller character standing tall cradling smaller character horizontally in a straight plank/flying balance across arms, both smiling.
+
+================================================================================
+8. ALPHABET YOGA POSES (A to Z - For "ABC Yoga" 8:59 Format - 26 Poses)
+================================================================================
+
+[A] Letter A Pose: Wide standing A-frame straddle, feet apart, torso tilted or hands touching overhead forming triangle peak (or Partner A-frame).
+[B] Letter B Pose: Standing straight against imaginary line with one knee tucked and top arm curved like B loops (or seated knees-bent profile).
+[C] Letter C Pose: Standing or kneeling Crescent Side Bend curving body cleanly into a C-arc.
+[D] Letter D Pose: Standing straight on one leg with other foot resting on inner knee/thigh and arched arm forming a D loop.
+[E] Letter E Pose: Seated/lying on back with legs straight up, torso upright, arms extended forward at 90 degrees forming E prongs.
+[F] Letter F Pose: Standing straight with one arm stretched forward horizontally and one leg lifted forward at 90 degrees.
+[G] Letter G Pose: Deep Garland / Curved Forward Fold curling arms inward like a rounded G.
+[H] Letter H Pose: Partner standing facing each other holding horizontal arms at chest height, OR solo wide stance with arms stretched horizontal at shoulder height.
+[I] Letter I Pose: Standing completely straight in Mountain Pose, feet together, arms pressed straight overhead.
+[J] Letter J Pose: Lying on back with straight legs together and lifting head/shoulders slightly in a curved J-hook (or standing tilted toe-point).
+[K] Letter K Pose: Standing straight on one leg, lifting opposite leg diagonally out and same-side arm diagonally up forming K-branches.
+[L] Letter L Pose: Seated L-Sit (Dandasana) in pure side profile, legs flat forward, torso straight vertical at 90 degrees, arms straight up.
+[M] Letter M Pose: Standing wide-legged with knees bent outward and hands on hips/elbows bent down like M-peaks (or Partner M arch).
+[N] Letter N Pose: Side profile seated/kneeling diagonal lunge where torso, thigh, and shin form sharp N-angles.
+[O] Letter O Pose: Full Wheel Bridge or seated Butterfly rounding arms overhead into a closed circle O.
+[P] Letter P Pose: Standing Tree Pose with one arm curving cleanly from shoulder to hip forming the top loop of P.
+[Q] Letter Q Pose: Round seated Boat/Circle pose with one extended straight leg tail angled downward like Q.
+[R] Letter R Pose: Standing on one leg with one hand on hip (P-loop) and opposite leg kicked diagonally forward-down as the R-leg.
+[S] Letter S Pose: Curved side-bending Eagle/Dancer pose creating a flowing S-curve from raised hand to back foot.
+[T] Letter T Pose: Standing Warrior III / Airplane Pose in side profile, straight standing leg + horizontal torso & back leg forming crisp T.
+[U] Letter U Pose: Seated Boat Pose or Plow/Shoulder-bridge curve forming a clear upward U-shape.
+[V] Letter V Pose: Seated V-Sit Boat Pose in side profile, straight torso leaning back 45 deg and straight legs lifted 45 deg forming clean V.
+[W] Letter W Pose: Seated wide-knee Goddess / Star squat with arms raised in W-shape (elbows bent, hands up).
+[X] Letter X Pose: Standing Star Pose in front view, feet wide apart and arms stretched diagonally up wide forming crisp X.
+[Y] Letter Y Pose: Standing tall with feet together and both arms raised diagonally upward in a wide V, forming crisp Y.
+[Z] Letter Z Pose: Side profile kneeling Z-lean (back shins flat, torso angled diagonally back, arms straight forward parallel to floor).
+
+================================================================================
+END OF MASTER PROMPT LIBRARY (99 POSES ACROSS 8 CATEGORIES)
+================================================================================

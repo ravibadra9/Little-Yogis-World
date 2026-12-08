@@ -1,0 +1,81 @@
+================================================================================
+LITTLE YOGIS WORLD — MASTER REUSABLE VOICEOVER PACK (PROMPT + SCRIPT)
+================================================================================
+
+1. VOICE STYLE PROMPT (For ElevenLabs / AI Voice / TTS Settings)
+--------------------------------------------------------------------------------
+"Warm, cheerful, playful young female kids-show host voice (similar to a gentle preschool teacher or friendly big sister). Bright, smiling, energetic yet soothing tone, clear neutral English pronunciation, natural expressive pacing, enthusiastic without shouting, clean studio mic quality, zero background noise or reverb."
+
+Tip for Generation:
+- Generate in one or a few audio files with a clean ~1.5-second pause between each numbered line (or generate each line separately). Once uploaded, each line can be auto-split into reusable clips and duck-mixed over any BGM.
+
+================================================================================
+2. MODULAR VOICEOVER SCRIPT
+================================================================================
+
+--- SECTION A: CHANNEL INTROS (4 Variations) ---
+
+[INTRO_01 - Main Energy / Balance / Flexibility]
+"Hello, little yogis! Welcome to Little Yogis World! Roll out your mat, take a big breath, and smile bright. Are you ready to stretch and shine? Three, two, one... let's go!"
+
+[INTRO_02 - Partner / Duo Yoga]
+"Hey friends! Welcome back to Little Yogis World! Grab a buddy, a sibling, or your favorite grown-up—it's partner yoga time! Ready? Three, two, one... here we go!"
+
+[INTRO_03 - Calm / Bedtime / Overthinking]
+"Hi, little yogis. Welcome to Little Yogis World. Let's take a soft, slow breath together, relax our bodies, and feel calm and cozy. Ready? Three, two, one... let's begin."
+
+[INTRO_04 - Short Universal Hook]
+"Hello, little yogis! Welcome to Little Yogis World! Time for fun yoga magic! Three, two, one... let's go!"
+
+--- SECTION B: POSE ENCOURAGEMENT & BREATHING CUES (10 Variations) ---
+
+[CUE_01] "Awesome! Let's try our next pose!"
+[CUE_02] "Ooh, look at this fun pose! Can you hold it nice and steady?"
+[CUE_03] "Take a deep breath in... and breathe out slow!"
+[CUE_04] "Nice balance! Keep smiling, you're doing great!"
+[CUE_05] "Stretch up tall! Feel that happy magic energy!"
+[CUE_06] "Super strong! Hold it just a little longer!"
+[CUE_07] "Way to go, little yogi! Stay steady and calm!"
+[CUE_08] "You're a yoga superstar! Keep breathing!"
+[CUE_09] "Awesome job! Now let's switch to the other side!"
+[CUE_10] "Round two! You've totally got this!"
+
+--- SECTION C: COUNTDOWN & TRANSITION CUES (4 Variations) ---
+
+[TRANS_01] "Almost done... three, two, one... great job!"
+[TRANS_02] "Three, two, one... time for the next pose!"
+[TRANS_03] "Hold it... three, two, one... nice!"
+[TRANS_04] "Three, two, one... here we go!"
+
+--- SECTION D: CHANNEL OUTROS (2 Variations) ---
+
+[OUTRO_01 - Energetic]
+"Woohoo! You did amazing today, little yogis! Thank you for playing and stretching in Little Yogis World! Don't forget to smile, drink some water, and subscribe for more yoga fun! Bye-bye!"
+
+[OUTRO_02 - Calm / Bedtime]
+"Wonderful job today, little yogis. You are strong, calm, and brave. Sweet dreams and see you next time in Little Yogis World. Bye!"
+
+--- SECTION E: CORE POSE NAME CALLOUTS (20 Reusable Callouts) ---
+
+[POSE_01] "Namaste Pose!"
+[POSE_02] "Butterfly Pose!"
+[POSE_03] "Tree Pose!"
+[POSE_04] "Dancer Pose!"
+[POSE_05] "Warrior Pose!"
+[POSE_06] "Airplane Pose!"
+[POSE_07] "Star Pose!"
+[POSE_08] "Boat Pose!"
+[POSE_09] "Cobra Pose!"
+[POSE_10] "Downward Dog!"
+[POSE_11] "Cat and Cow!"
+[POSE_12] "Child's Pose!"
+[POSE_13] "Frog Pose!"
+[POSE_14] "Bridge Pose!"
+[POSE_15] "Wheel Pose!"
+[POSE_16] "Shoulder Stand!"
+[POSE_17] "Crow Pose!"
+[POSE_18] "Triangle Pose!"
+[POSE_19] "Crescent Lunge!"
+[POSE_20] "Partner Heart Pose!"
+
+================================================================================

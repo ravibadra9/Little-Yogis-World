@@ -1,0 +1,160 @@
+================================================================================
+LITTLE YOGIS WORLD — MASTER WORKOUT DIRECTIONS & COACHING VOICEOVER SCRIPT
+(Full Step-by-Step Kids Yoga Guidance Pack)
+================================================================================
+
+VOICE STYLE PROMPT (For AI Voice / TTS):
+"Warm, cheerful, encouraging young female kids-fitness host voice. Clear, expressive, gentle teacher tone, smiling pacing, natural pauses between steps, zero background music or reverb."
+
+HOW TO GENERATE:
+Generate in 2-3 batches leaving ~1.5-second pauses between numbered lines.
+Upload the audio here and each line will be auto-trimmed, normalized, and placed into your reusable VoicePack!
+
+================================================================================
+PART 1: BODY ALIGNMENT & FORM COACHING CUES (16 Reusable Directions)
+================================================================================
+
+[FORM_01] "Stand tall with your feet flat on your mat, just like strong tree roots!"
+[FORM_02] "Roll your shoulders back and down, away from your ears!"
+[FORM_03] "Keep your back nice and long, like you're reaching the top of your head to the sky!"
+[FORM_04] "Spread your fingers wide like starfish on your mat for extra balance!"
+[FORM_05] "Fix your eyes on one still spot in front of you to stay super steady!"
+[FORM_06] "Pull your tummy in gently to make your core strong like a superhero!"
+[FORM_07] "Keep a soft micro-bend in your knees—never lock them tight!"
+[FORM_08] "Relax your face, drop your shoulders, and give me a big happy smile!"
+[FORM_09] "Press your palms together gently right in front of your heart!"
+[FORM_10] "Check your foot—place it on your calf or ankle, never right on your knee!"
+[FORM_11] "Keep your chest proud and open so you can take big, deep breaths!"
+[FORM_12] "Press evenly through both hands and both feet!"
+[FORM_13] "Look gently forward so your neck stays long and comfy!"
+[FORM_14] "Only stretch as far as feels good and cozy—never force your body!"
+[FORM_15] "A little wobble is totally okay! Wobbling means your muscles are getting stronger!"
+[FORM_16] "Tuck your chin slightly and relax your neck!"
+
+================================================================================
+PART 2: BREATHING, PACE & HOLD DIRECTIONS (12 Reusable Cues)
+================================================================================
+
+[BREATH_01] "Take a big, slow breath in through your nose... and blow it out like a birthday candle!"
+[BREATH_02] "Breathe in for four... three... two... one... and breathe out slow!"
+[BREATH_03] "Follow the breathing bubble—inhale big... exhale gentle!"
+[BREATH_04] "Let's hold this pose nice and still like a statue!"
+[BREATH_05] "You're halfway through! Keep holding steady!"
+[BREATH_06] "Just five more seconds—stay strong, you've got this!"
+[BREATH_07] "Slowly release the pose and shake out your arms and legs!"
+[BREATH_08] "Awesome job! Look at the Up Next box to see what's coming!"
+[BREATH_09] "Get ready for the next pose—let's move smoothly together!"
+[BREATH_10] "Take a tiny sip of water if you need one, then hop right back on your mat!"
+[BREATH_11] "Now let's balance on the other side so both legs get equal superpowers!"
+[BREATH_12] "Feel how calm, strong, and energized your body feels right now!"
+
+================================================================================
+PART 3: STEP-BY-STEP POSE INSTRUCTIONS (25 Core Kids Yoga Poses)
+================================================================================
+
+[INST_01_Namaste]
+"Sit cross-legged with a tall spine, press your palms together at your heart, and take one calm breath."
+
+[INST_02_Butterfly]
+"Bring the bottoms of your feet together, hold your toes, and gently flap your knees like butterfly wings!"
+
+[INST_03_Tree]
+"Stand on one strong leg, rest your other foot on your calf or thigh, and grow your arms tall like tree branches!"
+
+[INST_04_Dancer]
+"Balance on one leg, catch your back foot behind you, and reach your other arm forward like a graceful dancer!"
+
+[INST_05_Warrior2]
+"Step your feet wide apart, bend your front knee over your ankle, and stretch both arms out straight!"
+
+[INST_06_Warrior1]
+"Bend your front knee, keep your back leg straight behind you, and reach both arms up to the sky!"
+
+[INST_07_Airplane]
+"Balance on one leg, tip your chest forward, lift your back leg straight behind, and spread your arms like airplane wings!"
+
+[INST_08_Star]
+"Jump your feet wide apart and stretch both arms high into a giant V—shine bright like a superstar!"
+
+[INST_09_Triangle]
+"With wide straight legs, slide one hand down toward your shin and reach your top arm straight up to the sky!"
+
+[INST_10_Crescent_Lunge]
+"Bend your front knee, rest your back knee softly on the mat, and reach both arms up high!"
+
+[INST_11_Boat]
+"Sit on your mat, lean back slightly, lift both feet off the floor, and reach your arms forward like a floating boat!"
+
+[INST_12_Chair]
+"Keep your feet together, bend your knees like you're sitting in an invisible chair, and lift your arms!"
+
+[INST_13_Garland_Frog]
+"Squat down low with your knees wide, press your palms together at your chest, and keep your back tall!"
+
+[INST_14_Cat_Cow]
+"Come onto hands and knees—dip your belly and look up for Cow, then round your back high like a stretchy Cat!"
+
+[INST_15_Downward_Dog]
+"Press your hands and feet into the mat, lift your hips up high into an upside-down V, and stretch like a puppy!"
+
+[INST_16_Cobra]
+"Lie flat on your tummy, place your hands under your shoulders, and gently lift your chest like a friendly cobra!"
+
+[INST_17_Bow]
+"Lie on your tummy, bend both knees, hold your ankles, and lift your chest and legs up like a curving bow!"
+
+[INST_18_Childs_Pose]
+"Kneel and sit back onto your heels, fold forward gently, and rest your forehead softly on the mat."
+
+[INST_19_Bridge]
+"Lie on your back with knees bent and feet flat, press through your heels, and lift your hips up like a tall bridge!"
+
+[INST_20_Wheel]
+"Lie on your back with hands by your ears and feet flat, then push up strong into a giant rainbow arch!"
+
+[INST_21_Shoulder_Stand]
+"Lie on your back, support your lower back firmly with your hands, and point both toes straight up like a tall candle!"
+
+[INST_22_Crow]
+"Squat low, plant both hands wide on your mat, rest your knees on your upper arms, and gently tip forward to balance!"
+
+[INST_23_Seated_Forward_Fold]
+"Sit with both legs stretched straight ahead, reach up tall, and fold gently forward toward your toes!"
+
+[INST_24_Seated_Twist]
+"Sit cross-legged with a long spine, place one hand on your opposite knee, and twist gently to peek behind you!"
+
+[INST_25_Camel]
+"Kneel upright on your shins, open your chest wide, and reach your hands gently back toward your heels!"
+
+================================================================================
+PART 4: PARTNER / DUO WORKOUT DIRECTIONS (10 Reusable Duo Cues)
+================================================================================
+
+[DUO_01] "Face your partner, hold hands gently, and lean back slowly to balance together!"
+[DUO_02] "Sit back-to-back with your spines touching tall—feel your partner's breath!"
+[DUO_03] "Press the bottoms of your feet together and lift into a double Partner Boat!"
+[DUO_04] "Stand side-by-side, hold inner hands down, and reach outer arms up to form a big heart!"
+[DUO_05] "Mirror each other like twins—bend your front knee and stretch out into Warrior Two!"
+[DUO_06] "Communicate kindly with your partner and move nice and slow together!"
+[DUO_07] "Give your partner a big high-five—great teamwork!"
+[DUO_08] "Stand back-to-back, press gently together, and bend your knees into a Partner Chair!"
+[DUO_09] "Twist gently in the same direction and smile at your partner!"
+[DUO_10] "Hold hands steady and balance together—you make an awesome team!"
+
+================================================================================
+PART 5: CELEBRATION, MILESTONES & COOL-DOWN (8 Reusable Lines)
+================================================================================
+
+[MILE_01] "Quarter way done! Check out your Energy Meter climbing up!"
+[MILE_02] "Halfway there, little yogis! You're doing incredible!"
+[MILE_03] "Only three poses left—give it your best sparkle!"
+[MILE_04] "Final pose! Let's finish super strong and calm!"
+[MILE_05] "Notice how proud and happy your body feels after moving!"
+[MILE_06] "Take one final deep breath in... and let out a big happy sigh!"
+[MILE_07] "Give yourself a giant hug—you worked so hard today!"
+[MILE_08] "Awesome workout! Hydrate, smile, and see you in the next adventure!"
+
+================================================================================
+TOTAL: 71 NEW COACHING & WORKOUT DIRECTION CLIPS (On top of your 40 base clips!)
+================================================================================

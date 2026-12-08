@@ -1,0 +1,72 @@
+[
+  {
+    "character_group": "Solo_Elsa",
+    "unique_poses_count": 322,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_Elsa.png"
+  },
+  {
+    "character_group": "Solo_Rumi",
+    "unique_poses_count": 306,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_Rumi.png"
+  },
+  {
+    "character_group": "Duo_Barbie_Masha",
+    "unique_poses_count": 283,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Duo_Barbie_Masha.png"
+  },
+  {
+    "character_group": "Duo_Barbie_Rumi",
+    "unique_poses_count": 247,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Duo_Barbie_Rumi.png"
+  },
+  {
+    "character_group": "Solo_Masha",
+    "unique_poses_count": 241,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_Masha.png"
+  },
+  {
+    "character_group": "Duo_Anna_Masha",
+    "unique_poses_count": 50,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Duo_Anna_Masha.png"
+  },
+  {
+    "character_group": "Solo_Zoey",
+    "unique_poses_count": 42,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_Zoey.png"
+  },
+  {
+    "character_group": "Duo_Elsa_Masha",
+    "unique_poses_count": 40,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Duo_Elsa_Masha.png"
+  },
+  {
+    "character_group": "Duo_Masha_Rumi",
+    "unique_poses_count": 37,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Duo_Masha_Rumi.png"
+  },
+  {
+    "character_group": "Solo_Ladybug",
+    "unique_poses_count": 27,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_Ladybug.png"
+  },
+  {
+    "character_group": "Solo_Mira",
+    "unique_poses_count": 25,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_Mira.png"
+  },
+  {
+    "character_group": "Duo_Rapunzel_Masha",
+    "unique_poses_count": 25,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Duo_Rapunzel_Masha.png"
+  },
+  {
+    "character_group": "Solo_Moana",
+    "unique_poses_count": 24,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_Moana.png"
+  },
+  {
+    "character_group": "Solo_SpiderMan",
+    "unique_poses_count": 20,
+    "representative_file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\characters\\Solo_SpiderMan.png"
+  }
+]
