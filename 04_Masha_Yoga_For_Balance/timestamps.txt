@@ -1,0 +1,8 @@
+Video length:        8:00.0
+Intro (01_intro):    0:00.0 -> 0:23.5
+Song length (1 loop): 3:05.4
+Loop 1 starts:       0:23.5
+Loop 2 starts:       3:27.5
+02_song_one_full_loop: 0:23.5 -> 3:28.9
+03_song_loop2_to_end:  3:27.5 -> 8:00.0
+Note: Loop crossfade (1.45s) applied from beat drop (0:23.5) across the 8:00.0 track.

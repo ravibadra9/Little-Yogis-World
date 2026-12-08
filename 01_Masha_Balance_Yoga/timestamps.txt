@@ -1,0 +1,8 @@
+﻿Video length:        8:13.3
+Intro (01_intro):    0:00.0 -> 0:13.2
+Song length (1 loop): 5:56.1
+Loop 1 starts:       0:13.2
+Loop 2 starts:       6:09.3
+02_song_one_full_loop: 0:13.2 -> 6:09.3
+03_song_loop2_to_end:  6:09.3 -> 8:13.3
+Note: cut points found by comparing the audio with itself, not by ear.
