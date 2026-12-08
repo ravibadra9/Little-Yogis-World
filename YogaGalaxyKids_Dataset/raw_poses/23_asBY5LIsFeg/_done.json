@@ -1,0 +1,209 @@
+{
+  "idx": 23,
+  "id": "asBY5LIsFeg",
+  "title": "\ud83c\udf08 Kids Yoga for BetterYOGA Mobility Partner Yoga for Kids | Calm Down Before Bed | Yoga Galaxy Kids",
+  "duration": 514,
+  "view_count": 4443323,
+  "segments": [
+    {
+      "pose_idx": 1,
+      "t_start": 12,
+      "t_end": 32,
+      "t_mid": 20,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_01_t020.jpg"
+    },
+    {
+      "pose_idx": 2,
+      "t_start": 32,
+      "t_end": 52,
+      "t_mid": 40,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_02_t040.jpg"
+    },
+    {
+      "pose_idx": 3,
+      "t_start": 52,
+      "t_end": 72,
+      "t_mid": 60,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_03_t060.jpg"
+    },
+    {
+      "pose_idx": 4,
+      "t_start": 72,
+      "t_end": 92,
+      "t_mid": 80,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_04_t080.jpg"
+    },
+    {
+      "pose_idx": 5,
+      "t_start": 92,
+      "t_end": 112,
+      "t_mid": 100,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_05_t100.jpg"
+    },
+    {
+      "pose_idx": 6,
+      "t_start": 112,
+      "t_end": 132,
+      "t_mid": 120,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_06_t120.jpg"
+    },
+    {
+      "pose_idx": 7,
+      "t_start": 132,
+      "t_end": 152,
+      "t_mid": 140,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_07_t140.jpg"
+    },
+    {
+      "pose_idx": 8,
+      "t_start": 152,
+      "t_end": 172,
+      "t_mid": 160,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_08_t160.jpg"
+    },
+    {
+      "pose_idx": 9,
+      "t_start": 172,
+      "t_end": 192,
+      "t_mid": 180,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_09_t180.jpg"
+    },
+    {
+      "pose_idx": 10,
+      "t_start": 192,
+      "t_end": 212,
+      "t_mid": 200,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_10_t200.jpg"
+    },
+    {
+      "pose_idx": 11,
+      "t_start": 212,
+      "t_end": 232,
+      "t_mid": 220,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_11_t220.jpg"
+    },
+    {
+      "pose_idx": 12,
+      "t_start": 232,
+      "t_end": 252,
+      "t_mid": 240,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_12_t240.jpg"
+    },
+    {
+      "pose_idx": 13,
+      "t_start": 252,
+      "t_end": 272,
+      "t_mid": 260,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_13_t260.jpg"
+    },
+    {
+      "pose_idx": 14,
+      "t_start": 272,
+      "t_end": 292,
+      "t_mid": 280,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_14_t280.jpg"
+    },
+    {
+      "pose_idx": 15,
+      "t_start": 292,
+      "t_end": 312,
+      "t_mid": 300,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_15_t300.jpg"
+    },
+    {
+      "pose_idx": 16,
+      "t_start": 312,
+      "t_end": 332,
+      "t_mid": 320,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_16_t320.jpg"
+    },
+    {
+      "pose_idx": 17,
+      "t_start": 332,
+      "t_end": 352,
+      "t_mid": 340,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_17_t340.jpg"
+    },
+    {
+      "pose_idx": 18,
+      "t_start": 352,
+      "t_end": 372,
+      "t_mid": 360,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_18_t360.jpg"
+    },
+    {
+      "pose_idx": 19,
+      "t_start": 372,
+      "t_end": 392,
+      "t_mid": 380,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_19_t380.jpg"
+    },
+    {
+      "pose_idx": 20,
+      "t_start": 392,
+      "t_end": 412,
+      "t_mid": 400,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_20_t400.jpg"
+    },
+    {
+      "pose_idx": 21,
+      "t_start": 416,
+      "t_end": 432,
+      "t_mid": 424,
+      "duration_est": 16,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_21_t424.jpg"
+    },
+    {
+      "pose_idx": 22,
+      "t_start": 432,
+      "t_end": 452,
+      "t_mid": 440,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_22_t440.jpg"
+    },
+    {
+      "pose_idx": 23,
+      "t_start": 452,
+      "t_end": 472,
+      "t_mid": 460,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_23_t460.jpg"
+    },
+    {
+      "pose_idx": 24,
+      "t_start": 476,
+      "t_end": 492,
+      "t_mid": 484,
+      "duration_est": 16,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_24_t484.jpg"
+    },
+    {
+      "pose_idx": 25,
+      "t_start": 496,
+      "t_end": 512,
+      "t_mid": 504,
+      "duration_est": 16,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\23_asBY5LIsFeg\\pose_25_t504.jpg"
+    }
+  ]
+}

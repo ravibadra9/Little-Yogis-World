@@ -1,0 +1,129 @@
+{
+  "idx": 69,
+  "id": "UKHYSnDZMF8",
+  "title": "Yoga for Overthinking | Fun Easy Routine Daily | Yoga for Health | Kids Yoga | Yoga Galaxy Kids",
+  "duration": 330,
+  "view_count": 11774,
+  "segments": [
+    {
+      "pose_idx": 1,
+      "t_start": 16,
+      "t_end": 36,
+      "t_mid": 24,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_01_t024.jpg"
+    },
+    {
+      "pose_idx": 2,
+      "t_start": 36,
+      "t_end": 56,
+      "t_mid": 44,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_02_t044.jpg"
+    },
+    {
+      "pose_idx": 3,
+      "t_start": 56,
+      "t_end": 76,
+      "t_mid": 64,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_03_t064.jpg"
+    },
+    {
+      "pose_idx": 4,
+      "t_start": 76,
+      "t_end": 96,
+      "t_mid": 84,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_04_t084.jpg"
+    },
+    {
+      "pose_idx": 5,
+      "t_start": 96,
+      "t_end": 116,
+      "t_mid": 104,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_05_t104.jpg"
+    },
+    {
+      "pose_idx": 6,
+      "t_start": 116,
+      "t_end": 136,
+      "t_mid": 124,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_06_t124.jpg"
+    },
+    {
+      "pose_idx": 7,
+      "t_start": 136,
+      "t_end": 156,
+      "t_mid": 144,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_07_t144.jpg"
+    },
+    {
+      "pose_idx": 8,
+      "t_start": 156,
+      "t_end": 176,
+      "t_mid": 164,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_08_t164.jpg"
+    },
+    {
+      "pose_idx": 9,
+      "t_start": 176,
+      "t_end": 196,
+      "t_mid": 184,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_09_t184.jpg"
+    },
+    {
+      "pose_idx": 10,
+      "t_start": 196,
+      "t_end": 216,
+      "t_mid": 204,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_10_t204.jpg"
+    },
+    {
+      "pose_idx": 11,
+      "t_start": 216,
+      "t_end": 236,
+      "t_mid": 224,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_11_t224.jpg"
+    },
+    {
+      "pose_idx": 12,
+      "t_start": 236,
+      "t_end": 256,
+      "t_mid": 244,
+      "duration_est": 20,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_12_t244.jpg"
+    },
+    {
+      "pose_idx": 13,
+      "t_start": 260,
+      "t_end": 276,
+      "t_mid": 268,
+      "duration_est": 16,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_13_t268.jpg"
+    },
+    {
+      "pose_idx": 14,
+      "t_start": 280,
+      "t_end": 296,
+      "t_mid": 288,
+      "duration_est": 16,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_14_t288.jpg"
+    },
+    {
+      "pose_idx": 15,
+      "t_start": 300,
+      "t_end": 316,
+      "t_mid": 308,
+      "duration_est": 16,
+      "file": "C:\\Users\\admin\\Documents\\Yoga Kids\\YogaGalaxyKids_Dataset\\raw_poses\\69_UKHYSnDZMF8\\pose_15_t308.jpg"
+    }
+  ]
+}
