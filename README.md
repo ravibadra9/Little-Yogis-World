@@ -29,3 +29,5 @@ Complete production workspace, brand assets, modular voiceover library, BGM loop
   - Complete channel study across `91` videos (`72.4M+` views): `characters/` (`14` character/duo groups), `unique_poses_by_character/` (`1,689` cutouts), `unique_poses_master/` (`806` cross-character unique poses), `sheets/` (`18` contact sheets), `meta/`, `raw_poses/`, `analysis/channel_study_report.md`, and `all_yoga_pose_prompts.txt` (`99` pose prompts).
 - **[scripts/](scripts)**
   - Clean automation scripts for logo generation, V3 GUI rendering, demo video rendering, and pose curation.
+- **[app/](app)** & **[docs/ELEVENLABS_AND_MUSE_SETUP.md](docs/ELEVENLABS_AND_MUSE_SETUP.md)**
+  - Production multi-channel FastAPI + SQLite Master Engine ("Aatma" for `muse.ai`) and secure server-side ElevenLabsOfficial Developer API integration (`ELEVENLABSOFFICIAL_BASE_URL`, `ELEVENLABSOFFICIAL_API_KEY`), zero-repeat V3 preset ledger, non-repeating dialogue scripts, sidechain BGM ducking specs, and unit/contract tests in **[tests/](tests)**.

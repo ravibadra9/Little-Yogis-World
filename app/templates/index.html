@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ app_name }}</title>
+  <style>
+    :root { --bg: #f6f7fb; --card: #ffffff; --pink: #e83e8c; --purple: #6f42c1; --mint: #1ea896; --ink: #1e2130; --muted: #6c7286; --border: #e4e7f2; }
+    * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--ink); }
+    header { background: linear-gradient(120deg, var(--purple), var(--pink)); color: #fff; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    main { max-width: 1180px; margin: 24px auto; padding: 0 18px 60px; display: grid; gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; box-shadow: 0 4px 16px rgba(25, 20, 60, 0.04); }
+    h2 { margin: 0 0 12px; font-size: 1.05rem; color: var(--purple); }
+    label { display: block; font-size: 0.85rem; color: var(--muted); margin: 8px 0 4px; font-weight: 600; }
+    input, select, textarea { width: 100%; padding: 9px 11px; border: 1px solid var(--border); border-radius: 10px; font-size: 0.92rem; }
+    button { background: var(--pink); color: #fff; border: 0; border-radius: 10px; padding: 9px 16px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+    button.secondary { background: var(--purple); }
+    button.danger { background: #dc3545; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    .pill { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: #efe9fb; color: var(--purple); margin-right: 6px; }
+    .pill.locked { background: #f2f3f7; color: #8c92a4; text-decoration: line-through; }
+    .status-box { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: #f8f9fd; border: 1px solid var(--border); font-size: 0.86rem; white-space: pre-wrap; word-break: break-word; }
+    .hidden { display: none; }
+    .voice-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Little Yogis World • Master Engine & Voice Studio</h1>
+      <small id="connStatus">Sign in to connect backend studio</small>
+    </div>
+    <div id="userControls" class="hidden">
+      <span id="userEmailPill" class="pill"></span>
+      <button class="secondary" onclick="refreshAccount(true)">Refresh Limits</button>
+      <button onclick="logout()">Sign Out</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Auth Card -->
+    <section id="authSection" class="card">
+      <h2>Sign In or Register Channel Operator</h2>
+      <div class="grid-2">
+        <div>
+          <label>Email</label>
+          <input id="authEmail" type="email" placeholder="operator@littleyogis.world" />
+          <label>Password (8+ chars)</label>
+          <input id="authPass" type="password" placeholder="••••••••" />
+          <button onclick="login()">Sign In</button>
+          <button class="secondary" onclick="registerUser()">Register</button>
+          <div id="authMsg" class="status-box hidden"></div>
+        </div>
+        <div>
+          <p style="font-size:0.9rem;color:var(--muted);">
+            <strong>Security Boundary:</strong> All ElevenLabsOfficial requests stay strictly on the FastAPI backend. No upstream API keys ever reach the browser. Credits reflect the shared upstream key balance, while uploads, clones, tasks, channels, and history remain strictly isolated to your authenticated user.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authenticated Workspace -->
+    <div id="appWorkspace" class="hidden">
+      <section class="card">
+        <h2>Upstream Connection, Plan & Shared Balance</h2>
+        <div id="accountSummary">Loading...</div>
+        <div id="enginesList" style="margin-top:10px;"></div>
+      </section>
+
+      <div class="grid-2">
+        <!-- Explore Voices & Owned Voices -->
+        <section class="card">
+          <h2>Voice Library & Owned Clones</h2>
+          <label>Search Explore Catalog</label>
+          <div style="display:flex;gap:8px;">
+            <input id="libQuery" placeholder="calm, kids, cheerful..." />
+            <button style="margin-top:0;" onclick="searchLibrary()">Search</button>
+          </div>
+          <div id="libResults" class="status-box" style="max-height:210px;overflow:auto;"></div>
+          <h2 style="margin-top:16px;">Your Personal Clones</h2>
+          <button class="secondary" onclick="loadMyVoices()">Reload Clones</button>
+          <div id="myVoicesList" class="status-box" style="max-height:190px;overflow:auto;"></div>
+        </section>
+
+        <!-- Voice Cloning -->
+        <section class="card">
+          <h2>Step 1: Clone Sharp Kids Voice First (Audio <= 100 MB)</h2>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0 0 8px;">
+            Pahle ek clean 15-45s <strong>Sharp Kids Host</strong> voice sample upload &amp; clone karein (sharp articulation, smiling energy, zero background music), phir cloned <code>voice_id</code> se slot-calibrated dialogues generate karein.
+          </p>
+          <label>Sample Audio (.mp3, .wav, .m4a, .ogg, .opus, .flac, .aac)</label>
+          <input id="cloneFile" type="file" accept=".mp3,.wav,.m4a,.ogg,.opus,.flac,.aac,audio/*" />
+          <label>Voice Name</label>
+          <input id="cloneName" placeholder="Sharp Kids Host - Little Yogis" value="Sharp Kids Host" />
+          <label>Engine</label>
+          <select id="cloneEngine"></select>
+          <button id="cloneBtn" onclick="uploadAndClone()">Upload & Clone</button>
+          <div id="cloneStatus" class="status-box hidden"></div>
+        </section>
+      </div>
+
+      <div class="grid-2">
+        <!-- TTS Generation -->
+        <section class="card">
+          <h2>Generate Speech (Sync / Async)</h2>
+          <label>Selected voice_id (preserved byte-for-byte)</label>
+          <input id="ttsVoiceId" placeholder="Choose from Library or Clones" />
+          <label>Engine</label>
+          <select id="ttsEngine"></select>
+          <label>Script Text <span id="charCounter">0</span> chars</label>
+          <textarea id="ttsInput" rows="4" oninput="updateCharCount()" placeholder="Hello little yogis! Welcome to Little Yogis World!"></textarea>
+          <label><input id="ttsAsync" type="checkbox" style="width:auto;" checked /> Async mode (recommended for long scripts)</label>
+          <button id="ttsBtn" onclick="runTTS()">Generate Speech</button>
+          <button id="resumeBtn" class="secondary hidden" onclick="resumeLastTask()">Check again (Resume)</button>
+          <div id="ttsStatus" class="status-box hidden"></div>
+        </section>
+
+        <!-- Master Template & Muse.ai Handoff -->
+        <section class="card">
+          <h2>Multi-Channel Master Template ("Aatma" for Muse.ai)</h2>
+          <label>Channel Name</label>
+          <input id="chnName" placeholder="Little Yogis World" />
+          <label>Logo Reference & Character Sheet Image</label>
+          <div style="display:flex;gap:8px;">
+            <input id="chnLogo" value="Little_Yogis_World_Brand/little_yogis_world_logo.png" />
+            <input id="chnSheet" value="charactersheet.jpg" />
+          </div>
+          <label>Voice Style Prompt (Default: Sharp Kids Voice)</label>
+          <input id="chnStylePrompt" value="Sharp, crystal-clear, bright enthusiastic young kids yoga host voice; snappy upbeat articulation, cheerful smile in tone, clean studio close-mic clarity, zero mumble." />
+          <button onclick="createChannel()">Register Channel</button>
+          <button class="secondary" onclick="planUniqueEpisode()">Plan Zero-Repeat Episode + Muse.ai Handoff</button>
+          <div id="masterStatus" class="status-box hidden"></div>
+        </section>
+      </div>
+
+      <section class="card">
+        <h2>Your Reconciled Generation History</h2>
+        <button class="secondary" onclick="loadHistory()">Reconcile History</button>
+        <div id="historyList" class="status-box"></div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    let currentLimits = { chars_per_generation: 50000, engines: [] };
+    let lastChannelId = null;
+    let lastTaskId = null;
+
+    function showBox(id, txt) {
+      const el = document.getElementById(id);
+      el.classList.remove("hidden");
+      el.textContent = typeof txt === "string" ? txt : JSON.stringify(txt, null, 2);
+    }
+
+    async function api(path, opts = {}) {
+      const r = await fetch(path, { credentials: "same-origin", ...opts });
+      const data = await r.json().catch(() => ({ detail: { message: "Unexpected non-JSON error" } }));
+      if (!r.ok) {
+        const msg = data?.detail?.message || data?.detail || `HTTP ${r.status}`;
+        throw new Error(typeof msg === "string" ? msg : JSON.stringify(msg));
+      }
+      return data;
+    }
+
+    async function boot() {
+      try {
+        const u = await api("/api/auth/me");
+        onAuthed(u);
+      } catch {
+        document.getElementById("authSection").classList.remove("hidden");
+      }
+    }
+
+    async function login() {
+      try {
+        const res = await api("/api/auth/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: document.getElementById("authEmail").value, password: document.getElementById("authPass").value })
+        });
+        onAuthed(res.user);
+      } catch (e) { showBox("authMsg", e.message); }
+    }
+
+    async function registerUser() {
+      try {
+        const res = await api("/api/auth/register", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: document.getElementById("authEmail").value, password: document.getElementById("authPass").value })
+        });
+        onAuthed(res.user);
+      } catch (e) { showBox("authMsg", e.message); }
+    }
+
+    async function logout() {
+      await api("/api/auth/logout", { method: "POST" });
+      location.reload();
+    }
+
+    function onAuthed(user) {
+      document.getElementById("authSection").classList.add("hidden");
+      document.getElementById("appWorkspace").classList.remove("hidden");
+      document.getElementById("userControls").classList.remove("hidden");
+      document.getElementById("userEmailPill").textContent = `${user.email} (${user.role})`;
+      refreshAccount(false);
+      loadMyVoices();
+      loadHistory();
+    }
+
+    async function refreshAccount(force) {
+      try {
+        const me = await api(`/api/elevenlabs/me?refresh=${force}`);
+        currentLimits = me;
+        document.getElementById("connStatus").textContent = `Connected • Plan: ${me.plan} • Credits (Shared): ${me.credits}`;
+        document.getElementById("accountSummary").textContent =
+          `Plan: ${me.plan} | Shared Upstream Credits: ${me.credits} | Max Chars: ${me.chars_per_generation} | Concurrent Slots: ${me.concurrent_jobs} | RPM: ${me.rate_limit_per_min} | History Kept: ${me.history_kept}`;
+
+        const engDiv = document.getElementById("enginesList");
+        const ttsSel = document.getElementById("ttsEngine");
+        const cloneSel = document.getElementById("cloneEngine");
+        engDiv.innerHTML = "";
+        ttsSel.innerHTML = "";
+        cloneSel.innerHTML = "";
+        (me.engines || []).forEach(e => {
+          const span = document.createElement("span");
+          span.className = `pill ${e.unlocked ? "" : "locked"}`;
+          span.textContent = `${e.name} (${e.engine})`;
+          engDiv.appendChild(span);
+          if (e.unlocked) {
+            ttsSel.add(new Option(`${e.name} (${e.engine})`, e.engine));
+            cloneSel.add(new Option(`${e.name} (${e.engine})`, e.engine));
+          }
+        });
+      } catch (e) {
+        document.getElementById("connStatus").textContent = `Upstream Error: ${e.message}`;
+        document.getElementById("accountSummary").textContent = e.message;
+      }
+    }
+
+    async function searchLibrary() {
+      try {
+        const q = encodeURIComponent(document.getElementById("libQuery").value || "");
+        const res = await api(`/api/elevenlabs/library?q=${q}&per=20`);
+        const box = document.getElementById("libResults");
+        box.innerHTML = "";
+        (res.voices || []).forEach(v => {
+          const row = document.createElement("div");
+          row.className = "voice-row";
+          const lbl = document.createElement("span");
+          lbl.textContent = `${v.name} [${(v.tags || []).join(", ")}]`;
+          const btn = document.createElement("button");
+          btn.style.marginTop = "0";
+          btn.textContent = "Use ID";
+          btn.onclick = () => { document.getElementById("ttsVoiceId").value = v.voice_id; };
+          row.appendChild(lbl);
+          row.appendChild(btn);
+          box.appendChild(row);
+        });
+      } catch (e) { showBox("libResults", e.message); }
+    }
+
+    async function loadMyVoices() {
+      try {
+        const res = await api("/api/elevenlabs/voices");
+        const box = document.getElementById("myVoicesList");
+        box.innerHTML = "";
+        if (!res.voices.length) { box.textContent = "No personal cloned voices owned by this account yet."; return; }
+        res.voices.forEach(v => {
+          const row = document.createElement("div");
+          row.className = "voice-row";
+          const lbl = document.createElement("span");
+          lbl.textContent = `${v.name} (${v.engine}) — ${v.voice_id}`;
+          const actions = document.createElement("div");
+          const useBtn = document.createElement("button");
+          useBtn.style.marginTop = "0";
+          useBtn.textContent = "Use";
+          useBtn.onclick = () => {
+            document.getElementById("ttsVoiceId").value = v.voice_id;
+            document.getElementById("ttsEngine").value = v.engine;
+          };
+          const delBtn = document.createElement("button");
+          delBtn.style.marginTop = "0";
+          delBtn.className = "danger";
+          delBtn.textContent = "Delete";
+          delBtn.onclick = async () => {
+            if (!confirm(`Permanently delete voice '${v.name}'? This cannot be undone.`)) return;
+            await api(`/api/elevenlabs/voices/${encodeURIComponent(v.voice_id)}?confirm=true`, { method: "DELETE" });
+            loadMyVoices();
+          };
+          actions.appendChild(useBtn);
+          actions.appendChild(delBtn);
+          row.appendChild(lbl);
+          row.appendChild(actions);
+          box.appendChild(row);
+        });
+      } catch (e) { showBox("myVoicesList", e.message); }
+    }
+
+    async function uploadAndClone() {
+      const f = document.getElementById("cloneFile").files[0];
+      if (!f) return showBox("cloneStatus", "Choose an audio sample first.");
+      if (f.size > 100 * 1024 * 1024) return showBox("cloneStatus", "File exceeds 100 MB maximum.");
+      document.getElementById("cloneBtn").disabled = true;
+      try {
+        showBox("cloneStatus", "Uploading audio sample...");
+        const fd = new FormData();
+        fd.append("file", f);
+        const up = await api("/api/elevenlabs/upload", { method: "POST", body: fd });
+        showBox("cloneStatus", `Starting clone from uploaded sample...`);
+        const cl = await api("/api/elevenlabs/clone", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ source_voice_file: up.r2_url, name: document.getElementById("cloneName").value || "Kids Host", engine: document.getElementById("cloneEngine").value })
+        });
+        pollClone(cl.task_id);
+      } catch (e) {
+        showBox("cloneStatus", e.message);
+        document.getElementById("cloneBtn").disabled = false;
+      }
+    }
+
+    async function pollClone(tid) {
+      const iv = setInterval(async () => {
+        try {
+          const st = await api(`/api/elevenlabs/clone/status/${encodeURIComponent(tid)}`);
+          showBox("cloneStatus", st);
+          if (["completed", "failed", "cancelled"].includes(st.status) || st.resumable) {
+            clearInterval(iv);
+            document.getElementById("cloneBtn").disabled = false;
+            if (st.status === "completed") loadMyVoices();
+          }
+        } catch (e) { clearInterval(iv); showBox("cloneStatus", e.message); document.getElementById("cloneBtn").disabled = false; }
+      }, 3000);
+    }
+
+    function updateCharCount() {
+      document.getElementById("charCounter").textContent = document.getElementById("ttsInput").value.length;
+    }
+
+    async function runTTS() {
+      document.getElementById("resumeBtn").classList.add("hidden");
+      try {
+        const res = await api("/api/elevenlabs/tts", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            input: document.getElementById("ttsInput").value,
+            voice_id: document.getElementById("ttsVoiceId").value,
+            engine: document.getElementById("ttsEngine").value,
+            async: document.getElementById("ttsAsync").checked
+          })
+        });
+        lastTaskId = res.task_id;
+        showBox("ttsStatus", res);
+        if (res.status === "queued" || res.queued) pollTTS(res.task_id);
+        else { refreshAccount(true); loadHistory(); }
+      } catch (e) { showBox("ttsStatus", e.message); }
+    }
+
+    function pollTTS(tid) {
+      const iv = setInterval(async () => {
+        try {
+          const st = await api(`/api/elevenlabs/tts/result/${encodeURIComponent(tid)}`);
+          showBox("ttsStatus", st);
+          if (st.deadline_reached) {
+            clearInterval(iv);
+            document.getElementById("resumeBtn").classList.remove("hidden");
+          } else if (["completed", "failed"].includes(st.status)) {
+            clearInterval(iv);
+            refreshAccount(true);
+            loadHistory();
+          }
+        } catch (e) { clearInterval(iv); showBox("ttsStatus", e.message); }
+      }, 3000);
+    }
+
+    async function resumeLastTask() {
+      if (!lastTaskId) return;
+      document.getElementById("resumeBtn").classList.add("hidden");
+      const st = await api(`/api/elevenlabs/tts/result/${encodeURIComponent(lastTaskId)}/resume`, { method: "POST" });
+      showBox("ttsStatus", st);
+      if (st.status === "processing") pollTTS(lastTaskId);
+    }
+
+    async function loadHistory() {
+      try {
+        const res = await api("/api/elevenlabs/history");
+        showBox("historyList", res);
+      } catch (e) { showBox("historyList", e.message); }
+    }
+
+    async function createChannel() {
+      try {
+        const ch = await api("/api/channels", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            channel_name: document.getElementById("chnName").value,
+            logo_ref: document.getElementById("chnLogo").value,
+            charactersheet_ref: document.getElementById("chnSheet").value,
+            voice_style_prompt: document.getElementById("chnStylePrompt").value,
+            voice_id: document.getElementById("ttsVoiceId").value || null,
+            engine: document.getElementById("ttsEngine").value || "elpro",
+            music_api: { provider: "suno_or_local_bgm", ducking: true },
+            sfx_api: { provider: "local_sfx_bank", chime_on_disclaimer: true }
+          })
+        });
+        lastChannelId = ch.id;
+        showBox("masterStatus", ch);
+      } catch (e) { showBox("masterStatus", e.message); }
+    }
+
+    async function planUniqueEpisode() {
+      if (!lastChannelId) return showBox("masterStatus", "Register a channel first.");
+      try {
+        const res = await api(`/api/channels/${encodeURIComponent(lastChannelId)}/episodes/plan`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ title: "8-Minute Morning Stretch Adventure", pose_count: 15, pose_duration_sec: 30 })
+        });
+        showBox("masterStatus", res.blueprint);
+      } catch (e) { showBox("masterStatus", e.message); }
+    }
+
+    boot();
+  </script>
+</body>
+</html>
